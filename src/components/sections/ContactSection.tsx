@@ -1,5 +1,5 @@
 import { useState } from "react";
-import { Mail, Phone, MapPin, Linkedin, Github, Send, Check } from "lucide-react";
+import { Mail, MapPin, Linkedin, Github, Send, Check } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
@@ -11,12 +11,6 @@ const contactInfo = [
     label: "Email",
     value: "m.uday147@gmail.com",
     href: "mailto:m.uday147@gmail.com",
-  },
-  {
-    icon: Phone,
-    label: "Phone",
-    value: "+44 75 8687 5396",
-    href: "tel:+447586875396",
   },
   {
     icon: MapPin,
@@ -99,7 +93,7 @@ export const ContactSection = () => {
         <div className="max-w-5xl mx-auto">
           {/* Section header */}
           <div className="text-center mb-12">
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 heading-hover inline-block">
               Let's build something clear and useful.
             </h2>
             <div className="w-20 h-1 bg-primary rounded-full mx-auto" />

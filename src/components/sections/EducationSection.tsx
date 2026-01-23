@@ -50,7 +50,7 @@ export const EducationSection = () => {
         <div className="max-w-4xl mx-auto">
           {/* Section header */}
           <div className="mb-12">
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 heading-hover inline-block">
               Education
             </h2>
             <div className="w-20 h-1 bg-primary rounded-full" />

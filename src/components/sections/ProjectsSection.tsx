@@ -2,21 +2,15 @@ import { ExternalLink, Github, Star } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const featuredProject = {
-  title: "F1 2023 Race Pace Dashboard (Power BI)",
+  title: "Polyglot Harmony — Multilingual Chatbot",
   description:
-    "Built an interactive Power BI dashboard analysing 2023 race pace to compare teams and drivers, highlight trend lines, and enable clear performance narratives.",
-  tech: ["Power BI", "DAX", "Data Modelling", "Visual Storytelling"],
+    "Multilingual conversational chatbot with language detection and translation pipeline to support cross-language communication.",
+  tech: ["Python", "NLP", "Transformers", "GitHub Collaboration"],
+  github: "https://github.com/ud-reddy/Hack4Unity-Polyglot-Harmony-AI-Bot/blob/main/README.md",
   isFeatured: true,
 };
 
 const projects = [
-  {
-    title: "Polyglot Harmony — Multilingual Chatbot",
-    description:
-      "Multilingual conversational chatbot with language detection and translation pipeline to support cross-language communication.",
-    tech: ["Python", "NLP", "Transformers", "GitHub Collaboration"],
-    github: "https://github.com/ud-reddy/Hack4Unity-Polyglot-Harmony-AI-Bot/blob/main/README.md",
-  },
   {
     title: "CheerJP 2025 — Retro Game Boy Web Console",
     description:
@@ -54,7 +48,7 @@ export const ProjectsSection = () => {
         <div className="max-w-6xl mx-auto">
           {/* Section header */}
           <div className="mb-12">
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4">
+            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-foreground mb-4 heading-hover inline-block">
               Projects
             </h2>
             <div className="w-20 h-1 bg-primary rounded-full" />
@@ -88,17 +82,29 @@ export const ProjectsSection = () => {
                 ))}
               </div>
 
-              <Button
-                variant="outline"
-                className="border-primary text-primary hover:bg-primary hover:text-primary-foreground"
-              >
-                View Case Study
-              </Button>
+              {featuredProject.github && (
+                <Button
+                  asChild
+                  variant="outline"
+                  className="border-primary text-primary hover:bg-primary hover:text-primary-foreground"
+                >
+                  <a
+                    href={featuredProject.github}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2"
+                  >
+                    <Github className="w-4 h-4" />
+                    View on GitHub
+                    <ExternalLink className="w-3 h-3" />
+                  </a>
+                </Button>
+              )}
             </div>
           </div>
 
           {/* Project grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {projects.map((project, index) => (
               <div
                 key={index}

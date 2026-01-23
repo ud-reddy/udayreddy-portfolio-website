@@ -65,7 +65,7 @@ export const Navigation = () => {
               e.preventDefault();
               handleNavClick("#home");
             }}
-            className="text-lg font-semibold tracking-tight text-foreground hover:text-primary transition-colors duration-200"
+            className="text-lg font-semibold tracking-tight text-foreground heading-hover transition-all duration-300"
           >
             Uday Reddy
           </a>
@@ -91,16 +91,16 @@ export const Navigation = () => {
             ))}
           </div>
 
-          {/* Download CV Button - Desktop */}
+          {/* View CV Button - Desktop */}
           <div className="hidden lg:block">
             <Button
               asChild
               size="sm"
               className="bg-primary hover:bg-primary/90 text-primary-foreground gap-2"
             >
-              <a href="/assets/UdayKiranReddyMule_CV.pdf" download>
+              <a href="/assets/UdayKiranReddyMule_CV.pdf" target="_blank" rel="noopener noreferrer">
                 <Download className="w-4 h-4" />
-                Download CV
+                View CV
               </a>
             </Button>
           </div>
@@ -148,9 +148,9 @@ export const Navigation = () => {
               size="sm"
               className="mt-2 bg-primary hover:bg-primary/90 text-primary-foreground gap-2"
             >
-              <a href="/assets/UdayKiranReddyMule_CV.pdf" download>
+              <a href="/assets/UdayKiranReddyMule_CV.pdf" target="_blank" rel="noopener noreferrer">
                 <Download className="w-4 h-4" />
-                Download CV
+                View CV
               </a>
             </Button>
           </div>
