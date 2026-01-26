@@ -18,7 +18,7 @@
     --popover-foreground: 210 20% 95%;
 
     /* Primary - Racing Red (controlled usage ~15%) */
-    --primary: 0 85% 50%;
+    --primary: 0 72% 45%;
     --primary-foreground: 210 20% 98%;
 
     /* Secondary - Charcoal surface */
@@ -45,19 +45,19 @@
     --radius: 0.75rem;
 
     /* Custom tokens for telemetry feel */
-    --glow-red: 0 85% 50%;
+    --glow-red: 0 72% 45%;
     --glow-yellow: 45 100% 50%;
     --surface-noise: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
 
     /* Sidebar tokens */
     --sidebar-background: 222 40% 6%;
     --sidebar-foreground: 210 20% 90%;
-    --sidebar-primary: 0 85% 50%;
+    --sidebar-primary: 0 72% 45%;
     --sidebar-primary-foreground: 210 20% 98%;
     --sidebar-accent: 222 30% 12%;
     --sidebar-accent-foreground: 210 20% 90%;
     --sidebar-border: 222 30% 18%;
-    --sidebar-ring: 0 85% 50%;
+    --sidebar-ring: 0 72% 45%;
   }
 }
 
