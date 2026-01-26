@@ -59,7 +59,7 @@ export default {
         },
         // Custom Racing palette
         racing: {
-          red: "hsl(0 85% 50%)",
+          red: "hsl(0 72% 45%)",
           yellow: "hsl(45 100% 50%)",
           navy: "hsl(222 47% 5%)",
           charcoal: "hsl(222 40% 8%)",
