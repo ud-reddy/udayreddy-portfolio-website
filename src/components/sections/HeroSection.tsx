@@ -1,6 +1,7 @@
 import { ArrowDown, Database, BarChart3, Brain } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { TelemetryLine } from "@/components/TelemetryLine";
+import { Link } from "react-router-dom";
 
 const statBadges = [
   { icon: Database, label: "Power BI + SQL" },
@@ -9,13 +10,6 @@ const statBadges = [
 ];
 
 export const HeroSection = () => {
-  const scrollToSection = (id: string) => {
-    const element = document.getElementById(id);
-    if (element) {
-      element.scrollIntoView({ behavior: "smooth" });
-    }
-  };
-
   return (
     <section
       id="home"
@@ -54,18 +48,18 @@ export const HeroSection = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center mb-12 opacity-0 animate-fade-in stagger-4">
             <Button
               size="lg"
-              onClick={() => scrollToSection("projects")}
+              asChild
               className="bg-primary hover:bg-primary/90 text-primary-foreground px-8 py-6 text-lg font-medium glow-red-subtle hover:glow-red transition-all duration-300"
             >
-              View Projects
+              <Link to="/projects">View Projects</Link>
             </Button>
             <Button
               size="lg"
               variant="outline"
-              onClick={() => scrollToSection("contact")}
+              asChild
               className="border-border text-foreground hover:bg-secondary hover:border-primary/50 px-8 py-6 text-lg font-medium transition-all duration-300"
             >
-              Contact
+              <Link to="/contact">Contact</Link>
             </Button>
           </div>
 
@@ -85,14 +79,14 @@ export const HeroSection = () => {
 
         {/* Scroll indicator */}
         <div className="absolute bottom-8 left-1/2 -translate-x-1/2 opacity-0 animate-fade-in stagger-6">
-          <button
-            onClick={() => scrollToSection("about")}
+          <Link
+            to="/about"
             className="flex flex-col items-center gap-2 text-muted-foreground hover:text-primary transition-colors duration-300"
-            aria-label="Scroll to about section"
+            aria-label="View About page"
           >
-            <span className="text-xs uppercase tracking-widest">Scroll</span>
+            <span className="text-xs uppercase tracking-widest">About</span>
             <ArrowDown className="w-5 h-5 animate-float" />
-          </button>
+          </Link>
         </div>
       </div>
 
